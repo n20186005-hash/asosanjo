@@ -35,6 +35,8 @@ const schemas = [
     <dl class="mt-6 grid gap-4 text-sm leading-7">
       <div class="border-t hairline pt-3"><dt class="font-bold">所在地</dt><dd>熊本県{place.area}</dd></div>
       <div class="border-t hairline pt-3"><dt class="font-bold">現地情報・問い合わせ</dt><dd><a href={place.source}>{place.contact}</a></dd></div>
+      {place.hours && <div class="border-t hairline pt-3"><dt class="font-bold">開園時間</dt><dd>{place.hours}</dd></div>}
+      {place.fee && <div class="border-t hairline pt-3"><dt class="font-bold">料金</dt><dd>{place.fee}</dd></div>}
       <div class="border-t hairline pt-3"><dt class="font-bold">アクセス</dt><dd>{place.access}</dd></div>
     </dl>
     <div class="mt-7 flex flex-wrap gap-4">
@@ -43,7 +45,7 @@ const schemas = [
     </div>
     <figure class="mt-10">
       <img class="w-full" src={place.image} alt={place.name} loading="lazy" />
-      <figcaption class="mt-2 text-xs text-ink-soft">写真：<a href="https://www.env.go.jp/park/aso/data/mtasovc/sightseeing-information.html">環境省 阿蘇山上ビジターセンター</a></figcaption>
+      <figcaption class="mt-2 text-xs text-ink-soft">写真：<a href={place.photoSource ?? 'https://www.env.go.jp/park/aso/data/mtasovc/sightseeing-information.html'}>{place.photoCredit ?? '環境省 阿蘇山上ビジターセンター'}</a></figcaption>
     </figure>
     <h2 class="mt-12 text-2xl">見学の順序</h2>
     <ol class="mt-4 list-decimal space-y-3 pl-6 text-sm leading-7">
