@@ -837,6 +837,582 @@ export const nearby: NearbyPlace[] = [
     "kind": "水源公園・トンネル",
     "notice": "坑内は涼しく足元が湿ることがあります。羽織りと滑りにくい靴を用意し、最終入園前に到着します。",
     "stay": "高森駅周辺に泊まると、公園と鉄道を同じ拠点で回れます。"
+  },
+  {
+    "slug": "nishiyunoura",
+    "name": "西湯浦園地展望所",
+    "area": "阿蘇市西湯浦1452",
+    "region": "阿蘇市の外輪山",
+    "route": "阿蘇市の外輪山",
+    "tagline": "北外輪山から阿蘇谷へ張り出す尾根を歩く",
+    "kind": "展望所",
+    "notice": "風の強い日は帽子を固定し、狭い場所では立ち止まらず譲り合います。",
+    "stay": "内牧温泉を起点にすると、ミルクロードの展望所をまとめて巡れます。",
+    "visitSource": "https://www.aso-denku.jp/recommend/2026/06/西湯浦園地展望所/",
+    "image": "/images/nearby/nishiyunoura.webp",
+    "imageOriginal": "https://www.asocity-kanko.jp/files/uploads/2021/12/582b7bb0265f3efc79385c90eccda01a.jpg",
+    "imageWidth": 1000,
+    "imageHeight": 667,
+    "photoSource": "https://www.asocity-kanko.jp/spot/nishiyunouraenchi/",
+    "photoCredit": "阿蘇市観光協会",
+    "history": "ミルクロード沿いの北外輪山から細い尾根が張り出し、その先に阿蘇谷を一望する展望所があります。",
+    "features": "尾根に沿う道を進むと、谷の田園、丸い米塚、阿蘇五岳が順に視界へ入ります。",
+    "tip": "展望所へ出る前に入口で料金と利用時間を確かめ、谷に霧が出ていれば見通しを待ちます。",
+    "extraFaqs": [
+      {
+        "question": "どの入口を指定しますか？",
+        "answer": "西湯浦1452の展望所を指定します。"
+      },
+      {
+        "question": "料金は？",
+        "answer": "入口の料金表示を確認し、現金を用意しておくと入場がスムーズです。"
+      }
+    ],
+    "responsibility": "阿蘇市観光協会（見学案内）",
+    "responsibilitySource": "https://www.asocity-kanko.jp/spot/nishiyunouraenchi/",
+    "source": "https://www.asocity-kanko.jp/spot/nishiyunouraenchi/",
+    "contact": "阿蘇市観光協会（見学案内）",
+    "intro": "北外輪山から阿蘇谷へ張り出す尾根を歩く。ミルクロード沿いの北外輪山から細い尾根が張り出し、その先に阿蘇谷を一望する展望所があります。",
+    "access": "県道339号の西湯浦1452へ車で向かい、レストラン北山側の入口表示を確認します。",
+    "steps": [
+      "駐車場所から展望所の受付案内へ進む。",
+      "尾根の通路を展望地点まで進み、同じ道を戻る。"
+    ],
+    "photo": "展望地点から尾根の縁を手前に入れて、谷の奥行きを撮ります。",
+    "question": "雨や霧の日は？",
+    "answer": "遠景が閉ざされる日は尾根へ無理に出ず、小里など谷側の行程に切り替えます。"
+  },
+  {
+    "slug": "milk-factory",
+    "name": "ASO MILK FACTORY",
+    "area": "阿蘇市小里781",
+    "region": "阿蘇市の外輪山",
+    "route": "阿蘇市の外輪山",
+    "tagline": "阿部牧場の乳製品とバラ園を小里で楽しむ",
+    "kind": "乳製品工房・ショップ・庭園",
+    "notice": "食事と庭園は営業時間が異なるので、遅い到着では先に庭園の受付時刻を確認します。",
+    "stay": "内牧に泊まると、小里の施設と北外輪山を組み合わせやすくなります。",
+    "visitSource": "https://www.asocity-kanko.jp/spot/aso-milk-factory/",
+    "image": "/images/nearby/milk-factory.webp",
+    "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2021/08/shop2-cleaned.jpg",
+    "imageWidth": 326,
+    "imageHeight": 243,
+    "photoSource": "https://www.city.aso.kumamoto.jp/tourism/spot/meal/bussan/",
+    "photoCredit": "阿蘇市",
+    "history": "小里の「はな阿蘇美」にある阿部牧場の直営施設です。生乳を使うチーズ工房、ショップ、食事処と庭園が集まります。",
+    "features": "ドーム型温室の輪郭と屋外のバラ園の植栽を見比べ、建物を出入りしながら過ごせます。",
+    "tip": "庭園と飲食を両方楽しむなら、先に庭園を歩き、カフェを帰りの休憩に充てます。",
+    "extraFaqs": [
+      {
+        "question": "バラ以外の楽しみは？",
+        "answer": "ショップとカフェで牛乳、チーズや乳製品を使った菓子を選べます。"
+      },
+      {
+        "question": "施設名は牧場と同じですか？",
+        "answer": "地図では小里の ASO MILK FACTORY を指定します。"
+      }
+    ],
+    "responsibility": "運営：阿部牧場",
+    "responsibilitySource": "https://asomilkfactory.com/",
+    "source": "https://www.city.aso.kumamoto.jp/tourism/spot/meal/bussan/",
+    "contact": "阿部牧場",
+    "intro": "阿部牧場の乳製品とバラ園を小里で楽しむ。小里の「はな阿蘇美」にある阿部牧場の直営施設です。",
+    "access": "車は阿蘇市小里781の施設へ。展望所から下りた後の休憩にも組み込めます。",
+    "steps": [
+      "売店棟で工房、売店、飲食の位置を確認する。",
+      "庭園へ歩き、開花期は屋外とドームを順に巡る。"
+    ],
+    "photo": "庭園の小道から花越しに温室の曲面を入れると施設の特徴が伝わります。",
+    "question": "何時に行けば両方見られますか？",
+    "answer": "庭園とショップを巡るなら日中が便利です。バラドームの最終入場は16:30です。",
+    "hours": "ショップ・カフェ9:30〜18:00。ローズガーデン9:30〜17:00。"
+  },
+  {
+    "slug": "asobiba",
+    "name": "阿蘇内牧ファミリーパーク あそ☆ビバ",
+    "area": "阿蘇市内牧261-1",
+    "region": "阿蘇市の外輪山",
+    "route": "阿蘇市の外輪山",
+    "tagline": "大型遊具と芝生で子どもと休憩する内牧の公園",
+    "kind": "遊具公園",
+    "notice": "遊具の対象年齢を確認し、混雑時は滑り台の着地点を空けます。",
+    "stay": "内牧温泉に泊まる家族なら、チェックイン前後の短い立ち寄りに向きます。",
+    "visitSource": "https://www.city.aso.kumamoto.jp/tourism/spot/asobiba/",
+    "image": "/images/nearby/asobiba.webp",
+    "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2014/04/asobiba_02.jpg",
+    "imageWidth": 300,
+    "imageHeight": 213,
+    "photoSource": "https://www.city.aso.kumamoto.jp/tourism/spot/asobiba/",
+    "photoCredit": "阿蘇市",
+    "history": "阿蘇市が家族や地域の交流のために整備した公園で、遊具広場と芝生広場があります。",
+    "features": "複合遊具の周りには小型遊具、砂場やベンチもあり、年齢に合わせて遊ぶ場所を選べます。",
+    "tip": "遊具広場を先に、芝生は後半の休憩に回すと子どものペースに合わせられます。",
+    "extraFaqs": [
+      {
+        "question": "トイレはどこですか？",
+        "answer": "市の案内では遊具広場にあります。"
+      },
+      {
+        "question": "駐車場はありますか？",
+        "answer": "園内に普通車、大型車、身障者用の駐車区画があります。"
+      }
+    ],
+    "responsibility": "指定管理：株式会社ASOワークネット",
+    "responsibilitySource": "https://www.city.aso.kumamoto.jp/tourism/spot/asobiba/",
+    "source": "https://www.city.aso.kumamoto.jp/tourism/spot/asobiba/",
+    "contact": "株式会社ASOワークネット",
+    "intro": "大型遊具と芝生で子どもと休憩する内牧の公園。阿蘇市が家族や地域の交流のために整備した公園で、遊具広場と芝生広場があります。",
+    "access": "内牧261-1の園内駐車場へ。自転車は駐輪場所を利用します。",
+    "steps": [
+      "入口の利用案内を読み、遊具広場へ。",
+      "遊んだ後は芝生広場のベンチ側で休憩し、園路で入口へ戻る。"
+    ],
+    "photo": "他の家族が写り込まない角度から、大型遊具と芝生の全体を記録します。",
+    "question": "小さな子と過ごせますか？",
+    "answer": "大型遊具のほか小型遊具と砂場があり、対象年齢の表示で選べます。",
+    "hours": "9:00〜17:00。第2・第4火曜日（祝日は翌日）と12月29日〜1月3日は休園。",
+    "fee": "入園無料"
+  },
+  {
+    "slug": "aso-shrine",
+    "name": "阿蘇神社",
+    "area": "阿蘇市一の宮町宮地3083-1",
+    "region": "宮地・波野",
+    "route": "宮地・波野",
+    "tagline": "宮地の横参道から楼門と社殿を仰ぐ",
+    "kind": "神社・重要文化財",
+    "notice": "参拝の列を横切らず、祭事や境内の撮影表示に従います。",
+    "stay": "宮地周辺なら、神社と門前町、翌日の手野への移動を組みやすくなります。",
+    "visitSource": "https://www.city.aso.kumamoto.jp/tourism/spot/historic/shrine/",
+    "image": "/images/nearby/aso-shrine.webp",
+    "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2024/10/asojinnja-330x220.jpg",
+    "imageWidth": 330,
+    "imageHeight": 220,
+    "photoSource": "https://www.city.aso.kumamoto.jp/tourism/spot/historic/shrine/",
+    "photoCredit": "阿蘇市",
+    "history": "肥後国一の宮で、阿蘇を開いたと伝わる健磐龍命など十二神を祀ります。農耕と結び付いた祭事が続いています。",
+    "features": "参道は社殿にまっすぐ入らず横に伸びます。参道から楼門へ向きを変えると配置の特徴が分かります。",
+    "tip": "横参道を先に歩くと、正面へ回り込むときに楼門の規模がよく分かります。",
+    "extraFaqs": [
+      {
+        "question": "宮地駅と阿蘇駅のどちらですか？",
+        "answer": "歩いて向かう場合はJR宮地駅を起点にします。"
+      },
+      {
+        "question": "門前町はどこで組み合わせますか？",
+        "answer": "参拝後に横参道へ戻り、門前町の散策を続けられます。"
+      }
+    ],
+    "responsibility": "祭祀・参拝案内：阿蘇神社",
+    "responsibilitySource": "https://asojinja.or.jp/",
+    "source": "https://www.city.aso.kumamoto.jp/tourism/spot/historic/shrine/",
+    "contact": "阿蘇神社",
+    "intro": "宮地の横参道から楼門と社殿を仰ぐ。肥後国一の宮で、阿蘇を開いたと伝わる健磐龍命など十二神を祀ります。",
+    "access": "JR宮地駅側から徒歩で宮地の参道方面へ。車は神社周辺の案内駐車場を利用します。",
+    "steps": [
+      "横参道を進み、楼門と社殿の位置関係を眺める。",
+      "境内の表示に沿って参拝し、門前町側へ戻る。"
+    ],
+    "photo": "参道側で一歩引き、楼門の上下の屋根と両脇の空間を写します。",
+    "question": "楼門だけでも見られますか？",
+    "answer": "横参道から楼門の外観が見えます。参拝者の動線を空けて眺めましょう。"
+  },
+  {
+    "slug": "kokuzo",
+    "name": "国造神社",
+    "area": "阿蘇市一の宮町手野",
+    "region": "宮地・波野",
+    "route": "宮地・波野",
+    "tagline": "手野の北宮で白木の社殿と農耕祭事を知る",
+    "kind": "神社・県指定文化財",
+    "notice": "境内では囲いを越えず、祭事の日は地域の案内に沿って見学します。",
+    "stay": "宮地を拠点にすると、阿蘇神社と国造神社を別々に参拝できます。",
+    "visitSource": "https://www.city.aso.kumamoto.jp/education/cultural-property/list_of_cultural_property/kokuzou-shrine/",
+    "image": "/images/nearby/kokuzo.webp",
+    "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2024/08/IMGP3683-330x219.jpg",
+    "imageWidth": 330,
+    "imageHeight": 219,
+    "photoSource": "https://www.city.aso.kumamoto.jp/education/cultural-property/list_of_cultural_property/kokuzou-shrine/",
+    "photoCredit": "阿蘇市",
+    "history": "阿蘇神社の北にあることから北宮と呼ばれます。社殿は火災の翌年、1673年に細川綱利によって再建されました。",
+    "features": "ケヤキの白木と彫刻が神殿・拝殿の見どころです。境内には手野の大杉の切り株も保存されています。",
+    "tip": "宮地の阿蘇神社と続けて訪ねると、北宮の社殿との彫刻の違いを見比べられます。",
+    "extraFaqs": [
+      {
+        "question": "北宮とは何ですか？",
+        "answer": "阿蘇神社の北側にある国造神社の地元での呼び名です。"
+      },
+      {
+        "question": "どの建物が文化財ですか？",
+        "answer": "神殿と拝殿が熊本県指定重要文化財です。"
+      }
+    ],
+    "responsibility": "祭祀・問い合わせ：国造神社",
+    "responsibilitySource": "https://www.city.aso.kumamoto.jp/education/cultural-property/list_of_cultural_property/kokuzou-shrine/",
+    "source": "https://www.city.aso.kumamoto.jp/education/cultural-property/list_of_cultural_property/kokuzou-shrine/",
+    "contact": "国造神社",
+    "intro": "手野の北宮で白木の社殿と農耕祭事を知る。阿蘇神社の北にあることから北宮と呼ばれます。",
+    "access": "車は一の宮町手野の国造神社へ。宮地の阿蘇神社とは別の目的地として指定します。",
+    "steps": [
+      "鳥居から拝殿へ進み参拝する。",
+      "案内された範囲から白木の社殿を見て、大杉の保存場所へ進む。"
+    ],
+    "photo": "拝殿正面を避けた位置から、軒と装飾の重なりを撮ります。",
+    "question": "大杉は立っていますか？",
+    "answer": "台風後に枯死した大杉の切り株が境内に保存されています。"
+  },
+  {
+    "slug": "suzuran",
+    "name": "阿蘇市スズラン自生地公園",
+    "area": "阿蘇市波野大字波野3502-3",
+    "region": "宮地・波野",
+    "route": "宮地・波野",
+    "tagline": "波野高原で足元の小さなスズランを探す",
+    "kind": "自然公園・自生地",
+    "notice": "花を採らず、写真のためにも柵内や草地へ入らないようにします。",
+    "stay": "宮地周辺から早めに出発すると、花の観察と波野の立ち寄りを日中に組めます。",
+    "visitSource": "https://www.asocity-kanko.jp/spot/suzuranjiseichikouen/",
+    "image": "/images/nearby/suzuran.webp",
+    "imageOriginal": "https://www.asocity-kanko.jp/files/uploads/2022/01/aa884b977f73211c24dd399b70add9fb.jpg",
+    "imageWidth": 1000,
+    "imageHeight": 667,
+    "photoSource": "https://www.asocity-kanko.jp/spot/suzuranjiseichikouen/",
+    "photoCredit": "阿蘇市観光協会",
+    "history": "波野の高原にスズランが自生し、九州の高原に残る貴重な群落として保全されています。",
+    "features": "目線を下げると、葉の陰から小さな鐘形の白い花が下がる様子を見つけられます。",
+    "tip": "葉をよけず、観察路の数か所から低い目線で探すと白い花を見つけやすくなります。",
+    "extraFaqs": [
+      {
+        "question": "花はどこから探しますか？",
+        "answer": "観察路から葉の下を見ます。遠目で見えなくても花壇や草地に踏み込みません。"
+      },
+      {
+        "question": "道の駅と同じ場所ですか？",
+        "answer": "公園は独立した地点です。波野3502-3を指定します。"
+      }
+    ],
+    "responsibility": "施設保全：阿蘇市（公共施設等総合管理計画）",
+    "responsibilitySource": "https://www.city.aso.kumamoto.jp/files/uploads/2022/06/sougouplan.pdf#page=75",
+    "source": "https://www.asocity-kanko.jp/spot/suzuranjiseichikouen/",
+    "contact": "阿蘇市（公共施設等総合管理計画）",
+    "intro": "波野高原で足元の小さなスズランを探す。波野の高原にスズランが自生し、九州の高原に残る貴重な群落として保全されています。",
+    "access": "車で波野の自生地公園へ。道の駅波野とは別の地点を指定します。",
+    "steps": [
+      "入口で観察路と保護区域の表示を読む。",
+      "遊歩道から足元を観察し、通路上をそのまま戻る。"
+    ],
+    "photo": "通路側から望遠を使い、葉の下に並ぶ花を横から写します。",
+    "question": "見頃はいつですか？",
+    "answer": "観光協会の目安は5月中旬です。訪問前に阿蘇市の開花案内を確認してください。"
+  },
+  {
+    "slug": "namino",
+    "name": "道の駅 波野 神楽苑",
+    "area": "阿蘇市波野大字小地野1602",
+    "region": "宮地・波野",
+    "route": "宮地・波野",
+    "tagline": "国道57号でそばと高原野菜に立ち寄る",
+    "kind": "道の駅・直売所",
+    "notice": "買い物と昼食では利用時間が違うので、先に食事処のラストオーダーを確認します。",
+    "stay": "宮地や波野周辺の宿を起点に、荻岳と自生地の間の補給に使えます。",
+    "visitSource": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/namino/namino.html",
+    "image": "/images/nearby/namino.webp",
+    "imageOriginal": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/namino/namino.jpg",
+    "imageWidth": 220,
+    "imageHeight": 153,
+    "photoSource": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/namino/namino.html",
+    "photoCredit": "国土交通省 九州地方整備局",
+    "history": "波野の農産物と神楽文化を組み合わせた国道57号沿いの施設です。標高700mを超える高原で地元のそばや野菜に出会えます。",
+    "features": "直売所と食事処を軸に、神楽の名を持つ広場や休憩スペースがまとまっています。",
+    "tip": "昼は先に食事処へ寄り、日持ちする土産や野菜は出発前に選びます。",
+    "extraFaqs": [
+      {
+        "question": "そばを食べるなら何時までですか？",
+        "answer": "国土交通省の案内ではレストラン11:00〜15:30、注文は15:00までです。"
+      },
+      {
+        "question": "何を買えますか？",
+        "answer": "高原野菜やそば製品、地元の加工品を直売所で選べます。"
+      }
+    ],
+    "responsibility": "指定管理：株式会社 神楽苑",
+    "responsibilitySource": "https://www.city.aso.kumamoto.jp/municipal/business_policy/manager_system/",
+    "source": "https://www.city.aso.kumamoto.jp/tourism/spot/meal/bussan/",
+    "contact": "株式会社 神楽苑",
+    "intro": "国道57号でそばと高原野菜に立ち寄る。波野の農産物と神楽文化を組み合わせた国道57号沿いの施設です。",
+    "access": "国道57号から小地野1602の道の駅入口へ車で入ります。",
+    "steps": [
+      "駐車場から直売所へ入り、高原野菜やそば製品を見る。",
+      "食事処の受付を確認し、屋外の広場を通って休憩に戻る。"
+    ],
+    "photo": "歩行区画から施設名が分かる入口と高原の空を一緒に写します。",
+    "question": "波野駅と同じ場所ですか？",
+    "answer": "JR波野駅とは別の、国道57号沿いの道の駅です。",
+    "hours": "売店8:00〜18:00。食事処11:00〜15:30（ラストオーダー15:00）。"
+  },
+  {
+    "slug": "terasaka",
+    "name": "寺坂水源",
+    "area": "阿蘇郡南阿蘇村大字中松",
+    "region": "南阿蘇・高森",
+    "route": "南阿蘇・高森",
+    "tagline": "玉泉山教寺のたもとで小さな湧き口を眺める",
+    "kind": "湧水・寺の水辺",
+    "notice": "寺の参拝者や地域の通行を妨げず、水辺へ降りずに観察します。",
+    "stay": "中松に泊まるなら、白川水源など谷の複数の水辺を分けて回れます。",
+    "visitSource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=22",
+    "image": "/images/nearby/terasaka.webp",
+    "imageOriginal": "https://www.vill.minamiaso.lg.jp/dynamic/common/UploadFileOutput.ashx?c_id=29&id=22&set_pic=1&gzkbn=0&folder=info&file=29_22_pic1_Y3H4EPTX&ext=jpg",
+    "imageWidth": 280,
+    "imageHeight": 187,
+    "photoSource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=22",
+    "photoCredit": "南阿蘇村",
+    "history": "玉泉山教寺の御手洗場として知られる湧水です。南阿蘇村湧水群の一つとして平成の名水百選に含まれます。",
+    "features": "寺のそばの小さな水場で、水の流れる方向と石組みを近くから観察できます。",
+    "tip": "白川水源と合わせるなら、先に大きな流出を見てから寺坂の小さな水場へ移動します。",
+    "extraFaqs": [
+      {
+        "question": "白川水源と同じ場所ですか？",
+        "answer": "中松にある別の水源です。"
+      },
+      {
+        "question": "ホタルを観察するときは？",
+        "answer": "水辺に入らず、暗所で強い光を向けないようにします。"
+      }
+    ],
+    "responsibility": "施設案内：南阿蘇村企画観光課",
+    "responsibilitySource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=22",
+    "source": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=22",
+    "contact": "南阿蘇村企画観光課",
+    "intro": "玉泉山教寺のたもとで小さな湧き口を眺める。玉泉山教寺の御手洗場として知られる湧水です。",
+    "access": "中松の寺坂水源へ。村の施設案内に駐車場ありと掲載されています。",
+    "steps": [
+      "寺と水辺の位置を確かめ、通路から湧き口を見る。",
+      "水が流れ出す方向を眺め、来た通路を戻る。"
+    ],
+    "photo": "石組みと流れが重なる角度を、見学場所から探します。",
+    "question": "寺との関係は？",
+    "answer": "玉泉山教寺のたもとにあり、同寺の御手洗場として知られています。"
+  },
+  {
+    "slug": "takesaki",
+    "name": "竹崎水源",
+    "area": "阿蘇郡南阿蘇村大字両併",
+    "region": "南阿蘇・高森",
+    "route": "南阿蘇・高森",
+    "tagline": "流れに沿って黒砂が動く湧水を探す",
+    "kind": "湧水・水路",
+    "notice": "水路や田に入らず、地域の生活用水と農作業を優先します。",
+    "stay": "南阿蘇の集落側に宿を取り、水源を昼間に巡る行程へ組み込みます。",
+    "visitSource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=21",
+    "image": "/images/nearby/takesaki.webp",
+    "imageOriginal": "https://www.vill.minamiaso.lg.jp/dynamic/common/UploadFileOutput.ashx?c_id=29&id=21&set_pic=1&gzkbn=0&folder=info&file=29_21_pic1_MWG3NPWB&ext=jpg",
+    "imageWidth": 280,
+    "imageHeight": 187,
+    "photoSource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=21",
+    "photoCredit": "南阿蘇村",
+    "history": "南阿蘇村湧水群を構成する水源です。湧水が水路をつくり、水がわき出る場所が流れに沿って並びます。",
+    "features": "水面だけでなく、湧き口から黒い砂が吹き上がる動きに注目します。",
+    "tip": "水面への映り込みが強ければ、岸の上を少し移動して水底が見える角度を探します。",
+    "extraFaqs": [
+      {
+        "question": "湧き口はどう探しますか？",
+        "answer": "見学位置から水底を見て、黒い砂の動きを探します。"
+      },
+      {
+        "question": "水に入って観察できますか？",
+        "answer": "岸から観察し、水路には入りません。"
+      }
+    ],
+    "responsibility": "施設案内：南阿蘇村企画観光課",
+    "responsibilitySource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=21",
+    "source": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=21",
+    "contact": "南阿蘇村企画観光課",
+    "intro": "流れに沿って黒砂が動く湧水を探す。南阿蘇村湧水群を構成する水源です。",
+    "access": "南阿蘇村の竹崎水源を指定して向かい、農地の入口をふさがないよう現地案内に従います。",
+    "steps": [
+      "見学できる水路沿いから水面を観察する。",
+      "黒砂の動く場所と下流を見比べ、同じ道を戻る。"
+    ],
+    "photo": "水面の反射が少ない角度で、黒砂と流れの両方を写します。",
+    "question": "池を見に行く場所ですか？",
+    "answer": "川のような流れに沿って湧水地点が点在する水辺です。"
+  },
+  {
+    "slug": "myojin",
+    "name": "明神池名水公園",
+    "area": "阿蘇郡南阿蘇村大字吉田",
+    "region": "南阿蘇・高森",
+    "route": "南阿蘇・高森",
+    "tagline": "吉田の湧水池で水面と岸辺の変化を見る",
+    "kind": "湧水公園",
+    "notice": "飲料は持参し、池の水は飲用を控えてください。",
+    "stay": "吉田や白水周辺に泊まり、白川水源と時間を分けて巡れます。",
+    "visitSource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=16",
+    "image": "/images/nearby/myojin.webp",
+    "imageOriginal": "https://www.vill.minamiaso.lg.jp/dynamic/common/UploadFileOutput.ashx?c_id=29&id=16&set_pic=1&gzkbn=0&folder=info&file=29_16_pic1_YRK5LEBL&ext=jpg",
+    "imageWidth": 280,
+    "imageHeight": 187,
+    "photoSource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=16",
+    "photoCredit": "南阿蘇村",
+    "history": "かつて広い沼沢湖だった場所が、昭和28年の水害と後の整備を経て現在の池になりました。",
+    "features": "池の複数の箇所から水がわくため、岸に沿って位置を変えると水面の表情が変わります。",
+    "tip": "池の一方向だけで引き返さず、通路の範囲で見る向きを変えて湧き方を比べます。",
+    "extraFaqs": [
+      {
+        "question": "白川水源との違いは？",
+        "answer": "池の複数箇所から湧く水を、岸辺を移動しながら観察できます。"
+      },
+      {
+        "question": "車で寄れますか？",
+        "answer": "南阿蘇村の施設案内に駐車場ありと記載があります。"
+      }
+    ],
+    "responsibility": "施設案内：南阿蘇村企画観光課",
+    "responsibilitySource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=16",
+    "source": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=16",
+    "contact": "南阿蘇村企画観光課",
+    "intro": "吉田の湧水池で水面と岸辺の変化を見る。かつて広い沼沢湖だった場所が、昭和28年の水害と後の整備を経て現在の池になりました。",
+    "access": "吉田の明神池名水公園を指定し、村が案内する駐車場から歩きます。",
+    "steps": [
+      "公園入口から池の縁へ進み、湧水の動きを見る。",
+      "岸の見学範囲を歩いて角度を変え、入口へ戻る。"
+    ],
+    "photo": "岸の緑と水面の反射が重なる位置を通路上から探します。",
+    "question": "池の水は飲めますか？",
+    "answer": "南阿蘇村は飲用を控えるよう案内しています。"
+  },
+  {
+    "slug": "kannon",
+    "name": "観音桜公園展望所",
+    "area": "阿蘇郡南阿蘇村",
+    "region": "南阿蘇・高森",
+    "route": "南阿蘇・高森",
+    "tagline": "南外輪山から観音桜と阿蘇五岳を眺める",
+    "kind": "展望所・桜",
+    "notice": "桜の根元や牧草地に踏み込まず、現地の境界を守ります。",
+    "stay": "久木野周辺を拠点にすると、南外輪山の展望所を日中に巡れます。",
+    "visitSource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "image": "/images/nearby/kannon.webp",
+    "imageOriginal": "https://www.vill.minamiaso.lg.jp/kiji0032929/3_2929_6910_up_xpyoqpel.jpg",
+    "imageWidth": 280,
+    "imageHeight": 158,
+    "photoSource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "photoCredit": "南阿蘇村",
+    "history": "南外輪山の斜面にある展望地点です。観音桜と、その向こうに見える阿蘇五岳を一緒に眺められます。",
+    "features": "花期は桜を手前に、花期以外は斜面から谷へ下りる地形を主役にします。",
+    "tip": "花の時季は桜の近くに人が集まります。最初に離れた場所から木と山の関係を眺めます。",
+    "extraFaqs": [
+      {
+        "question": "花がない時期は？",
+        "answer": "阿蘇五岳と谷の地形を展望できます。"
+      },
+      {
+        "question": "撮影位置は？",
+        "answer": "桜へ寄るより展望側から桜と山並みを一緒に入れます。"
+      }
+    ],
+    "responsibility": "現地案内：南阿蘇村",
+    "responsibilitySource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "source": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "contact": "南阿蘇村",
+    "intro": "南外輪山から観音桜と阿蘇五岳を眺める。南外輪山の斜面にある展望地点です。",
+    "access": "「観音桜公園展望所」を目的地にし、開花期は現地の進入・駐車案内を確認します。",
+    "steps": [
+      "展望地点まで表示に沿って進み、先に五岳の方角を確認する。",
+      "桜と山並みの重なりを見てから指定の通路で戻る。"
+    ],
+    "photo": "斜面の桜と遠い山を横構図に入れると距離感を残せます。",
+    "question": "一心行の大桜と同じですか？",
+    "answer": "南外輪山側にある別の桜です。"
+  },
+  {
+    "slug": "torinokozuka",
+    "name": "鳥の小塚公園 免の石望見所",
+    "area": "阿蘇郡南阿蘇村",
+    "region": "南阿蘇・高森",
+    "route": "南阿蘇・高森",
+    "tagline": "南阿蘇の谷を望む免の石望見所",
+    "kind": "公園・展望所",
+    "notice": "この見学は公園の範囲で行い、林や登山道へは案内に従ってください。",
+    "stay": "南阿蘇村内の宿を起点に、道の駅や谷側の温泉と組み合わせられます。",
+    "visitSource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "image": "/images/nearby/torinokozuka.webp",
+    "imageOriginal": "https://www.vill.minamiaso.lg.jp/kiji0032929/3_2929_6890_up_71w5s7qa.jpg",
+    "imageWidth": 280,
+    "imageHeight": 186,
+    "photoSource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "photoCredit": "南阿蘇村",
+    "history": "南阿蘇を見渡す公園で、免の石望見所として村の案内に掲載されています。",
+    "features": "森の縁と谷が一続きに見えます。遠くの山だけでなく手前の斜面にも目を向けると高低差が伝わります。",
+    "tip": "遠景が開ける時間に訪ね、低い雲が入ってきたら谷側の立ち寄りを先にします。",
+    "extraFaqs": [
+      {
+        "question": "何を目印に入力しますか？",
+        "answer": "「鳥の小塚公園」または「免の石望見所」を使います。"
+      },
+      {
+        "question": "どんな日に寄りますか？",
+        "answer": "谷を見渡す場所なので、遠景が見える日に向いています。"
+      }
+    ],
+    "responsibility": "現地案内：南阿蘇村",
+    "responsibilitySource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "source": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
+    "contact": "南阿蘇村",
+    "intro": "南阿蘇の谷を望む免の石望見所。南阿蘇を見渡す公園で、免の石望見所として村の案内に掲載されています。",
+    "access": "地図では「鳥の小塚公園」を指定し、免の石の登山ルート入口と分けます。",
+    "steps": [
+      "公園入口の表示を確認して見晴らしの開く場所まで歩く。",
+      "眼下の集落と斜面を見比べ、園内通路を戻る。"
+    ],
+    "photo": "森の縁を手前に入れ、谷の開け方が分かる角度で撮ります。",
+    "question": "免の石まで登りますか？",
+    "answer": "このページは公園の展望案内です。登山コースの受付や入口は別に確認します。"
+  },
+  {
+    "slug": "tsukimawari",
+    "name": "月廻り公園",
+    "area": "阿蘇郡高森町高森",
+    "region": "南阿蘇・高森",
+    "route": "南阿蘇・高森",
+    "tagline": "草地越しに根子岳の切り立つ輪郭を眺める",
+    "kind": "公園・草地",
+    "notice": "草地の利用表示に従い、遊んでいる人の近くで三脚を広げないようにします。",
+    "stay": "高森町内の宿を拠点に、公園と湧水トンネルを同じ日に巡れます。",
+    "visitSource": "https://www.town.kumamoto-takamori.lg.jp/site/kanko/1898.html",
+    "image": "/images/nearby/tsukimawari.webp",
+    "imageOriginal": "https://www.town.kumamoto-takamori.lg.jp/uploaded/image/1961.jpg",
+    "imageWidth": 488,
+    "imageHeight": 488,
+    "photoSource": "https://www.town.kumamoto-takamori.lg.jp/site/kanko/1898.html",
+    "photoCredit": "高森町",
+    "history": "高森の草地から根子岳方面が開ける公園です。町の案内では、ここかららくだ山も望めます。",
+    "features": "広い草地と起伏の鋭い山が対照的です。根子岳とらくだ山をそれぞれの方向に探します。",
+    "tip": "草地から見える山を先に探し、昼休憩は高森の町側に移して取れます。",
+    "extraFaqs": [
+      {
+        "question": "どんな山が見えますか？",
+        "answer": "根子岳方面が開け、町の案内ではらくだ山も望めます。"
+      },
+      {
+        "question": "短時間でも立ち寄れますか？",
+        "answer": "入口側から草地と山を眺めれば、散策を短くまとめられます。"
+      }
+    ],
+    "responsibility": "施設案内：高森町政策推進課",
+    "responsibilitySource": "https://www.town.kumamoto-takamori.lg.jp/site/kanko/1898.html",
+    "source": "https://www.town.kumamoto-takamori.lg.jp/site/kanko/1898.html",
+    "contact": "高森町政策推進課",
+    "intro": "草地越しに根子岳の切り立つ輪郭を眺める。高森の草地から根子岳方面が開ける公園です。",
+    "access": "高森町内から「月廻り公園」を指定します。温泉施設だけを目的地に入力するときは公園入口も確認します。",
+    "steps": [
+      "公園側から草地の見晴らしが開く場所へ進む。",
+      "根子岳とらくだ山の方向を見比べ、入口側へ戻る。"
+    ],
+    "photo": "根子岳の鋭い稜線を空で抜き、手前に草地を入れます。",
+    "question": "温泉と同じ営業時間ですか？",
+    "answer": "公園の見学と周辺の温泉営業は別です。温泉は営業案内を確認してください。"
   }
 ];
 
