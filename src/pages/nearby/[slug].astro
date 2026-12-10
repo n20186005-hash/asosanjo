@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import TopicFaq from '../../components/TopicFaq.astro';
+import { SITE } from '../../config/site';
+import { breadcrumbSchema, faqSchemaFor } from '../../config/schema';
+import { nearby, placeMap } from '../../data/nearby';
+
+export const prerender = true;
+export function getStaticPaths() {
+  return nearby.map((place) => ({ params: { slug: place.slug }, props: { place } }));
+}
+const { place } = Astro.props;
+const map = placeMap(place.name, place.area);
+const description = place.intro + ' 現地への行き方と見学のポイントを紹介します。';
+const faqs = [
+  { question: place.question, answer: place.answer },
+  { question: 'どうやって行きますか？', answer: place.access },
+  { question: 'どこから写真を撮るとよいですか？', answer: place.photo },
+  ...place.extraFaqs,
+];
+const schemas = [
+  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: place.name, description, image: new URL(place.image, SITE.url).href, hasMap: map, url: new URL(Astro.url.pathname, SITE.url).href, address: { '@type': 'PostalAddress', addressRegion: '熊本県', addressLocality: place.area, addressCountry: 'JP' } },
+  breadcrumbSchema([
+    { name: 'ホーム', url: new URL('/', SITE.url).href },
+    { name: '周辺観光', url: new URL('/nearby/', SITE.url).href },
+    { name: place.name, url: new URL(Astro.url.pathname, SITE.url).href },
+  ]),
+  faqSchemaFor(faqs),
+];
+---
+<BaseLayout title={`${place.name}｜アクセス・見どころ・地図`} description={description} image={place.image} imageAlt={place.name} structuredData={schemas}>
+  <PageHero eyebrow={place.region} title={place.name} description={place.tagline} image={place.image} compact>
+    <div class="mt-6 flex flex-wrap items-center gap-4 text-sm">
+      {place.hours && <p>{place.hours}</p>}
+      <a class="button-primary" href={map}>{place.name}を地図で見る</a>
+      <a class="button-secondary" href={map}>Google マップの評価・口コミ</a>
+    </div>
+  </PageHero>
+
+  <section class="border-b hairline bg-paper-deep/55 py-12 md:py-16" aria-labelledby="about-place">
+    <div class="site-container-narrow">
+      <h2 id="about-place" class="text-3xl">{place.name}について</h2>
+      <p class="mt-4 text-sm font-bold"><a href={place.responsibilitySource}>{place.responsibility}</a></p>
+      <p class="mt-3 text-sm leading-8 text-ink-soft">{place.history}</p>
+    </div>
+  </section>
+
+  <div class="site-container-narrow grid gap-12 py-16 md:py-24">
+    <section>
+      <h2 class="text-3xl">{place.name}を巡る</h2>
+      <p class="mt-4 text-sm leading-8 text-ink-soft">{place.intro}</p>
+      <h3 class="mt-7 text-xl">訪問のヒント</h3>
+      <p class="mt-3 text-sm leading-8 text-ink-soft">{place.tip}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">基本情報</h2>
+      <dl class="mt-5 grid gap-4 text-sm leading-7 sm:grid-cols-2">
+        <div class="border-t hairline pt-3"><dt class="font-bold">名称</dt><dd>{place.name}</dd></div>
+        <div class="border-t hairline pt-3"><dt class="font-bold">種類</dt><dd>{place.kind}</dd></div>
+        <div class="border-t hairline pt-3"><dt class="font-bold">所在地</dt><dd>熊本県{place.area}</dd></div>
+        <div class="border-t hairline pt-3"><dt class="font-bold">現地情報・問い合わせ</dt><dd><a href={place.source}>{place.contact}</a></dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">利用時間・料金</h2>
+      <dl class="mt-5 space-y-4 text-sm leading-7">
+        <div><dt class="font-bold">利用時間</dt><dd>{place.hours ?? '通行・開放情報は現地の案内をご覧ください。'}</dd></div>
+        <div><dt class="font-bold">料金</dt><dd>{place.fee ?? '入場・駐車の案内は現地の掲示をご覧ください。'}</dd></div>
+      </dl>
+      <a class="button-ghost mt-4" href={place.visitSource ?? place.source}>現地の案内を見る</a>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">交通アクセス</h2>
+      <p class="mt-4 text-sm leading-8 text-ink-soft">{place.access}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">景観・施設の見どころ</h2>
+      <p class="mt-4 text-sm leading-8 text-ink-soft">{place.features}</p>
+      <figure class="mt-6">
+        <img class="w-full" src={place.image} alt={place.name} width={place.imageWidth} height={place.imageHeight} loading="lazy" />
+        <figcaption class="mt-2 text-xs text-ink-soft">写真：<a href={place.photoSource ?? 'https://www.env.go.jp/park/aso/data/mtasovc/sightseeing-information.html'}>{place.photoCredit ?? '環境省 阿蘇山上ビジターセンター'}</a> · <a href={place.imageOriginal}>掲載元の写真</a></figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">歩いて巡る順序</h2>
+      <ol class="mt-4 list-decimal space-y-3 pl-6 text-sm leading-7">
+        {place.steps.map((step) => <li>{step}</li>)}
+      </ol>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">見学時の注意</h2>
+      <p class="mt-4 text-sm leading-8 text-ink-soft">{place.notice}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">写真を撮るなら</h2>
+      <p class="mt-4 text-sm leading-7">{place.photo}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">宿泊の拠点</h2>
+      <p class="mt-4 text-sm leading-7">{place.stay}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">訪問者の口コミ</h2>
+      <p class="mt-4 text-sm"><a href={map}>{place.name}の評価と口コミを Google マップで見る</a></p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl">住所・地図</h2>
+      <p class="mt-4 text-sm">熊本県{place.area}</p>
+      <a class="button-primary mt-5" href={map}>{place.name}への経路を Google マップで調べる</a>
+    </section>
+  </div>
+
+  <TopicFaq items={faqs} />
+  <div class="site-container-narrow pb-16"><a class="button-ghost" href="/nearby/">周辺観光の一覧へ</a></div>
+</BaseLayout>

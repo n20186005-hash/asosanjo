@@ -10,6 +10,7 @@ import LocationSection from '../components/LocationSection.astro';
 import SourcesSection from '../components/SourcesSection.astro';
 import WeatherSection from '../components/WeatherSection.astro';
 import { HIGHLIGHTS, FOOD_SPOTS } from '../data/content';
+import { nearby, nearbyRoutes } from '../data/nearby';
 import { faqSchema } from '../config/schema';
 ---
 <BaseLayout preloadImage="/images/hero.webp" extraSchemas={[faqSchema()]}>
@@ -52,6 +53,7 @@ import { faqSchema } from '../config/schema';
         </div>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="/guide/" class="button-ghost">阿蘇の成り立ち・見どころへ <Icon name="arrow" size={17} /></a>
+          <a href="/nearby/" class="button-ghost">周辺観光を見る <Icon name="arrow" size={17} /></a>
           <a href="/plan/" class="button-ghost">季節とプランの読み方 <Icon name="arrow" size={17} /></a>
         </div>
       </div>
@@ -106,6 +108,25 @@ import { faqSchema } from '../config/schema';
         <h2 class="mt-5 text-4xl leading-[1.45] text-white md:text-6xl">大地の層を、<br />ゆっくり読む。</h2>
         <p class="mt-6 text-sm leading-8 text-white/75">緑の草原、黒い火山砂、噴煙、冬の白。阿蘇山上の色は、季節だけでなく、その日の風と光にも変えられます。</p>
       </div>
+    </div>
+  </section>
+
+  <section id="nearby" class="border-y hairline py-16 md:py-24">
+    <div class="site-container">
+      <SectionHeading eyebrow="AROUND ASO" title="山上から足を延ばす、周辺観光" description="外輪山の展望所、宮地・波野の景勝地、南阿蘇と高森の湧水や神社を巡ります。" />
+      <div class="mt-9 grid gap-8 md:grid-cols-3">
+        {nearbyRoutes.map((route) => (
+          <div class="border-t hairline pt-4">
+            <h3 class="text-xl">{route}</h3>
+            <ul class="mt-3 space-y-2 text-sm">
+              {nearby.filter((place) => place.route === route).slice(0, 3).map((place) => (
+                <li><a href={`/nearby/${place.slug}/`}>{place.name}</a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <a href="/nearby/" class="button-ghost mt-8">周辺観光をすべて見る <Icon name="arrow" size={17} /></a>
     </div>
   </section>
 
