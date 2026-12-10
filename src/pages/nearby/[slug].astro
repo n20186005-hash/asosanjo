@@ -17,9 +17,10 @@ const faqs = [
   { question: place.question, answer: place.answer },
   { question: 'どうやって行きますか？', answer: place.access },
   { question: 'どこから写真を撮るとよいですか？', answer: place.photo },
+  ...place.extraFaqs,
 ];
 const schemas = [
-  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: place.name, description, image: place.image, hasMap: map, url: new URL(Astro.url.pathname, SITE.url).href, address: { '@type': 'PostalAddress', addressRegion: '熊本県', addressLocality: place.area, addressCountry: 'JP' } },
+  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: place.name, description, image: new URL(place.image, SITE.url).href, hasMap: map, url: new URL(Astro.url.pathname, SITE.url).href, address: { '@type': 'PostalAddress', addressRegion: '熊本県', addressLocality: place.area, addressCountry: 'JP' } },
   breadcrumbSchema([
     { name: 'ホーム', url: new URL('/', SITE.url).href },
     { name: '周辺観光', url: new URL('/nearby/', SITE.url).href },
@@ -29,7 +30,14 @@ const schemas = [
 ];
 ---
 <BaseLayout title={`${place.name}｜アクセス・見どころ・地図`} description={description} image={place.image} imageAlt={place.name} structuredData={schemas}>
-  <PageHero eyebrow={place.region} title={place.name} description={place.intro} compact />
+  <PageHero eyebrow={place.region} title={place.name} description={place.intro} image={place.image} compact />
+  <section class="border-b hairline bg-paper-deep/55 py-12 md:py-16" aria-labelledby="about-place">
+    <div class="site-container-narrow">
+      <h2 id="about-place" class="text-3xl">{place.name}について</h2>
+      <p class="mt-4 text-sm font-bold"><a href={place.responsibilitySource}>{place.responsibility}</a></p>
+      <p class="mt-3 text-sm leading-8 text-ink-soft">{place.history}</p>
+    </div>
+  </section>
   <section class="site-container-narrow py-16 md:py-24">
     <h2 class="text-3xl">基本情報・交通</h2>
     <dl class="mt-6 grid gap-4 text-sm leading-7">
@@ -40,19 +48,25 @@ const schemas = [
       <div class="border-t hairline pt-3"><dt class="font-bold">アクセス</dt><dd>{place.access}</dd></div>
     </dl>
     <div class="mt-7 flex flex-wrap gap-4">
-      <a class="button-primary" href={map}>Google マップで場所と口コミを見る</a>
+      <a class="button-primary" href={map}>{place.name}を地図で見る</a>
       <a class="button-secondary" href={place.source}>現地の案内を見る</a>
     </div>
+    <h2 class="mt-12 text-2xl">景観・施設の見どころ</h2>
+    <p class="mt-4 text-sm leading-8 text-ink-soft">{place.features}</p>
+    <h2 class="mt-10 text-2xl">訪問のヒント</h2>
+    <p class="mt-4 text-sm leading-8 text-ink-soft">{place.tip}</p>
     <figure class="mt-10">
-      <img class="w-full" src={place.image} alt={place.name} loading="lazy" />
-      <figcaption class="mt-2 text-xs text-ink-soft">写真：<a href={place.photoSource ?? 'https://www.env.go.jp/park/aso/data/mtasovc/sightseeing-information.html'}>{place.photoCredit ?? '環境省 阿蘇山上ビジターセンター'}</a></figcaption>
+      <img class="w-full" src={place.image} alt={place.name} width={place.imageWidth} height={place.imageHeight} loading="lazy" />
+      <figcaption class="mt-2 text-xs text-ink-soft">写真：<a href={place.photoSource ?? 'https://www.env.go.jp/park/aso/data/mtasovc/sightseeing-information.html'}>{place.photoCredit ?? '環境省 阿蘇山上ビジターセンター'}</a> · <a href={place.imageOriginal}>掲載元の写真</a></figcaption>
     </figure>
-    <h2 class="mt-12 text-2xl">見学の順序</h2>
+    <h2 class="mt-12 text-2xl">歩いて巡る順序</h2>
     <ol class="mt-4 list-decimal space-y-3 pl-6 text-sm leading-7">
       {place.steps.map((step) => <li>{step}</li>)}
     </ol>
     <h2 class="mt-10 text-2xl">写真を撮るなら</h2>
     <p class="mt-4 text-sm leading-7">{place.photo}</p>
+    <h2 class="mt-10 text-2xl">訪問者の口コミ</h2>
+    <p class="mt-4 text-sm"><a href={map}>{place.name}の口コミを Google マップで見る</a></p>
   </section>
   <TopicFaq items={faqs} />
   <div class="site-container-narrow pb-16"><a class="button-ghost" href="/nearby/">周辺観光の一覧へ</a></div>
