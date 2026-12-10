@@ -1,5 +1,10 @@
 interface NearbyPlace {
   slug: string;
+  tagline: string;
+  kind: string;
+  notice: string;
+  stay: string;
+  visitSource?: string;
   name: string;
   area: string;
   region: string;
@@ -61,13 +66,23 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "五岳はどちら側に見えますか？",
         "answer": "展望地から阿蘇谷を挟んだ南側に並びます。"
+      },
+      {
+        "question": "朝に行くなら何を準備しますか？",
+        "answer": "風を通しにくい上着を用意し、バスの場合は展望所までの歩き時間も見込みます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光協会",
     "responsibilitySource": "https://www.asocity-kanko.jp/spot/daikanbou/",
     "imageOriginal": "https://www.env.go.jp/park/aso/data/mtasovc/img/sightseeing-information/daikanbou.png",
     "imageWidth": 1200,
-    "imageHeight": 746
+    "imageHeight": 746,
+    "tagline": "阿蘇谷と五岳を見渡す北外輪山の展望地",
+    "kind": "展望地",
+    "notice": "柵の内側から眺め、風の強い日は帽子や三脚を固定しましょう。",
+    "stay": "内牧温泉に泊まると、北外輪山と谷の温泉街を別々の時間帯に楽しめます。",
+    "fee": "入場無料",
+    "visitSource": "https://www.jrkyushu.co.jp/trains/asoboy/pdf/asoboy_map.pdf#page=2"
   },
   {
     "slug": "sensuikyo",
@@ -99,13 +114,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "山上広場から歩くコースですか？",
         "answer": "この案内では宮地側から仙酔峡に入り、現地の見学路を往復します。"
+      },
+      {
+        "question": "花期にどんな靴が向きますか？",
+        "answer": "駐車場所から岩の谷を見に出るので、底が滑りにくい歩き慣れた靴が向きます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光課",
     "responsibilitySource": "https://www.city.aso.kumamoto.jp/tourism/spot/flower/",
     "imageOriginal": "https://www.env.go.jp/park/aso/data/mtasovc/img/sightseeing-information/sensuikyou.png",
     "imageWidth": 1200,
-    "imageHeight": 746
+    "imageHeight": 746,
+    "tagline": "ミヤマキリシマと火山岩の谷を歩く",
+    "kind": "渓谷・花の名所",
+    "notice": "斜面に踏み込まず、岩が濡れている日は足場の安定した見学地点で折り返しましょう。",
+    "stay": "宮地周辺を起点にすると、仙酔峡と阿蘇神社を同じ日に組みやすくなります。"
   },
   {
     "slug": "tawarayama-pass",
@@ -137,13 +160,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "車で通過するだけでも見られますか？",
         "answer": "車を所定の場所に停めてから展望所を利用すると、谷全体をゆっくり観察できます。"
+      },
+      {
+        "question": "谷の景色を広く撮るには？",
+        "answer": "田畑と集落を手前に入れ、奥の山並みまで横位置でつなぎます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：南阿蘇村の観光案内「みなみあそ info」",
     "responsibilitySource": "https://minamiaso.info/spot/tawarayamaviewpark/",
     "imageOriginal": "https://www.env.go.jp/park/aso/data/mtasovc/img/sightseeing-information/tawarayama.png",
     "imageWidth": 1200,
-    "imageHeight": 746
+    "imageHeight": 746,
+    "tagline": "南郷谷の田園を西から見渡す峠",
+    "kind": "峠・展望所",
+    "notice": "峠道のカーブでは路上撮影を避け、展望所の停車場所から歩きます。",
+    "stay": "南阿蘇村内に泊まれば、翌日に白川水源など谷側の見学へ移れます。"
   },
   {
     "slug": "takamoridono-cedars",
@@ -175,13 +206,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "足元が濡れている日は？",
         "answer": "急がず、指定された経路の状態を見て折り返す場所を決めます。"
+      },
+      {
+        "question": "杉を一枚に収めるには？",
+        "answer": "幹の近くで見上げたあと、通路上で少し引いて二本の枝を画面に入れます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：高森町役場 政策推進課 商工観光係",
     "responsibilitySource": "https://asotakamori-kanko.com/sightseeing/高森殿の杉/",
     "imageOriginal": "https://www.env.go.jp/park/aso/data/mtasovc/img/sightseeing-information/takamoridon.png",
     "imageWidth": 1200,
-    "imageHeight": 746
+    "imageHeight": 746,
+    "tagline": "二本の大杉の枝ぶりを見比べる",
+    "kind": "巨木・自然景観",
+    "notice": "幹や根元に登らず、ゲートの案内に従って通行してください。",
+    "stay": "高森駅周辺を拠点にすれば、杉を訪ねた後に町内で食事や休憩を取りやすくなります。"
   },
   {
     "slug": "isshingyo-cherry",
@@ -213,13 +252,23 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "公園は何のために設置されましたか？",
         "answer": "村条例は大桜の保存と地域の交流などを目的に掲げています。"
+      },
+      {
+        "question": "混み合う日はどう回りますか？",
+        "answer": "花見用の駐車案内に従い、木の全体を見てから空いた通路側へ進みます。"
       }
     ],
     "responsibility": "設置・保存事業：南阿蘇村",
     "responsibilitySource": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00000510.html",
     "imageOriginal": "https://www.env.go.jp/park/aso/data/mtasovc/img/sightseeing-information/isshingyou.png",
     "imageWidth": 1200,
-    "imageHeight": 746
+    "imageHeight": 746,
+    "tagline": "田園に枝を広げる中松の一本桜",
+    "kind": "公園・一本桜",
+    "notice": "花見の誘導表示に従い、木を守る柵の外から観察しましょう。",
+    "stay": "中松や白水周辺を拠点にすると、桜と水源を別の日程にできます。",
+    "hours": "条例上の休園日は原則毎月第2木曜日。桜の時季は公園の案内を確認。",
+    "visitSource": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00000510.html"
   },
   {
     "slug": "kamishikimi-shrine",
@@ -251,13 +300,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "穿戸磐への入口は？",
         "answer": "社殿の背後へ進む前に境内の案内を確認します。"
+      },
+      {
+        "question": "撮影の前にどこへ寄りますか？",
+        "answer": "まず社殿で参拝し、その後で参道や穿戸磐を撮ると動線がまとまります。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：高森観光推進機構（案内・御朱印）",
     "responsibilitySource": "https://asotakamori-kanko.com/sightseeing/上色見熊野座神社/",
     "imageOriginal": "https://www.env.go.jp/park/aso/data/mtasovc/img/sightseeing-information/kamishikimi.png",
     "imageWidth": 1200,
-    "imageHeight": 746
+    "imageHeight": 746,
+    "tagline": "石灯籠の参道から穿戸磐へ",
+    "kind": "神社・石段",
+    "notice": "石段では手を空け、参拝者を通してから撮影位置を取りましょう。",
+    "stay": "高森町内に泊まる場合、参拝と駅近くの御朱印受付を別の時間に組めます。"
   },
   {
     "slug": "kabutoiwa",
@@ -290,13 +347,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "霧が濃い日は何を見ますか？",
         "answer": "遠景が隠れる日は、無理に見晴らしを待たず別の立ち寄り先に切り替えます。"
+      },
+      {
+        "question": "最初に探す目印は？",
+        "answer": "谷の向こうの稜線を見る前に、丸い米塚を探すと目の前の景色を整理できます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光課・阿蘇市観光協会の案内",
     "responsibilitySource": "https://www.asocity-kanko.jp/spot/kabutoiwa/",
     "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2014/04/viewplace_kabutoiwa.jpg",
     "imageWidth": 180,
-    "imageHeight": 144
+    "imageHeight": 144,
+    "tagline": "ミルクロードから米塚と五岳を望む",
+    "kind": "展望所",
+    "notice": "駐車場と展望所の移動は歩道を使い、草地や車道に出て撮影しないでください。",
+    "stay": "内牧温泉を拠点にすると、ここから大観峰まで北外輪山を巡りやすくなります。"
   },
   {
     "slug": "futae-pass",
@@ -329,13 +394,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "ベビーカーで石畳を歩けますか？",
         "answer": "坂と石の凹凸があるため、短い範囲で路面を見て判断してください。"
+      },
+      {
+        "question": "短い散策はどこで折り返しますか？",
+        "answer": "峠側から見通しのよい石畳を少し下り、道が急になる手前で戻る方法があります。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光課・阿蘇市観光協会の案内",
     "responsibilitySource": "https://www.asocity-kanko.jp/spot/hutaenotouge/",
     "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2014/04/viewplace_hutae.jpg",
     "imageWidth": 180,
-    "imageHeight": 144
+    "imageHeight": 144,
+    "tagline": "豊後街道の石畳をたどる峠",
+    "kind": "旧街道・石畳",
+    "notice": "帰りの上りに備えて余力を残し、濡れた石や段差では歩幅を小さくしましょう。",
+    "stay": "阿蘇市街や内牧に泊まり、石畳歩きは足元が見やすい時間帯に組むと回りやすくなります。"
   },
   {
     "slug": "matoishi-ochaya-spring",
@@ -368,13 +441,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "水をくめますか？",
         "answer": "採水や飲用は現地表示を確認し、このページでは史跡としての見学を案内しています。"
+      },
+      {
+        "question": "見学を短時間にまとめるには？",
+        "answer": "御茶屋跡への入口を確かめ、泉水の石組みを見てから同じ経路を戻ります。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光課・阿蘇市観光協会の案内",
     "responsibilitySource": "https://www.city.aso.kumamoto.jp/tourism/spot/water_source/",
     "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2014/04/ws_otyaya.jpg",
     "imageWidth": 180,
-    "imageHeight": 144
+    "imageHeight": 144,
+    "tagline": "御茶屋跡で街道と水辺の関係をたどる",
+    "kind": "史跡・水源",
+    "notice": "集落の出入口をふさがず、石組みに足を掛けたり水辺に降りたりしないでください。",
+    "stay": "赤水・内牧周辺を拠点にすると、的石の史跡と外輪山の展望をつなげられます。"
   },
   {
     "slug": "shiroyama-viewpoint",
@@ -407,13 +488,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "道路上から写真を撮れますか？",
         "answer": "車は所定の場所に停め、撮影は展望スペースから行います。"
+      },
+      {
+        "question": "谷の起伏を見たいときは？",
+        "answer": "展望スペースから田の区画を追い、その奥で外輪山が立ち上がる箇所を探します。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光課・阿蘇市観光協会の案内",
     "responsibilitySource": "https://www.asocity-kanko.jp/spot/shiroyama/",
     "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2014/04/viewplace_shiroyama.jpg",
     "imageWidth": 180,
-    "imageHeight": 135
+    "imageHeight": 135,
+    "tagline": "やまなみハイウェイの入口で阿蘇谷を見返す",
+    "kind": "展望所",
+    "notice": "県道から出入りする際は後続車に注意し、駐車してから展望スペースへ向かいます。",
+    "stay": "一の宮・宮地の宿を拠点にすると、阿蘇神社と展望所を組み合わせやすくなります。"
   },
   {
     "slug": "ogidake",
@@ -446,13 +535,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "何をナビに入れますか？",
         "answer": "波野大字中江の荻岳展望所を指定します。"
+      },
+      {
+        "question": "山並みを写真で後から見分けるには？",
+        "answer": "西を最初に撮り、北、南の順に記録すると方角を振り返りやすくなります。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光課・阿蘇市観光協会の案内",
     "responsibilitySource": "https://www.asocity-kanko.jp/spot/ogidake/",
     "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2014/04/viewplace_ogidake.jpg",
     "imageWidth": 180,
-    "imageHeight": 144
+    "imageHeight": 144,
+    "tagline": "波野から阿蘇・九重・祖母の稜線を見比べる",
+    "kind": "山頂展望所",
+    "notice": "視界が落ちたら山頂付近で長く待たず、案内された経路で引き返しましょう。",
+    "stay": "波野への出発を早めたい場合は、宮地など阿蘇市東側を拠点にします。"
   },
   {
     "slug": "koga-falls",
@@ -485,13 +582,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "二本の滝をどう見分けますか？",
         "answer": "現地案内を手がかりに、男滝と女滝の落ち口を順に探します。"
+      },
+      {
+        "question": "冬の訪問に持って行くものは？",
+        "answer": "防寒着と防滑性のある靴を用意し、両手を空けて歩ける荷物にまとめます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：阿蘇市観光課・阿蘇市観光協会の案内",
     "responsibilitySource": "https://www.city.aso.kumamoto.jp/tourism/spot/water_source/",
     "imageOriginal": "https://www.city.aso.kumamoto.jp/files/uploads/2019/01/koga_waterfall.jpg",
     "imageWidth": 169,
-    "imageHeight": 226
+    "imageHeight": 226,
+    "tagline": "坂梨の岩壁に落ちる二筋の滝",
+    "kind": "滝・冬の氷瀑",
+    "notice": "凍結時は路面の状態を見ながら進み、滑りやすい区間の手前で折り返してください。",
+    "stay": "宮地周辺に宿を取ると、坂梨に立ち寄った後に阿蘇神社方面へ回れます。"
   },
   {
     "slug": "sugaru-collapse-memorial",
@@ -524,18 +629,26 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "何年の地震の記録ですか？",
         "answer": "2016年熊本地震の記録です。"
+      },
+      {
+        "question": "どの順で見ると比較しやすいですか？",
+        "answer": "伝承碑を読んでから旧橋の橋げた、斜面、新橋の順に視線を移すと位置関係を追えます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：南阿蘇村の施設案内",
     "responsibilitySource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
     "imageOriginal": "https://www.vill.minamiaso.lg.jp/kiji0032929/3_2929_6966_up_gehsaiks.jpg",
     "imageWidth": 280,
-    "imageHeight": 187
+    "imageHeight": 187,
+    "tagline": "熊本地震の斜面崩壊と復旧を伝える展望所",
+    "kind": "震災伝承碑・展望所",
+    "notice": "碑の前では後ろの見学者に通路を譲り、斜面側へ立ち入らず展望位置から観察します。",
+    "stay": "立野から河陽方面に進む日程なら、南阿蘇村内を拠点に震災遺構と橋を巡れます。"
   },
   {
     "slug": "yo-mule",
     "name": "新阿蘇大橋展望所（ヨ・ミュール）",
-    "area": "阿蘇郡南阿蘇村",
+    "area": "阿蘇郡南阿蘇村河陽4368-1",
     "region": "南阿蘇・高森",
     "route": "南阿蘇・高森",
     "image": "/images/nearby/yo-mule.webp",
@@ -563,13 +676,23 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "鉄道の橋も見えますか？",
         "answer": "展望所から白川第一橋梁を望めます。"
+      },
+      {
+        "question": "休憩室と屋外は同じ時間に利用できますか？",
+        "answer": "休憩室は9時から17時。屋外展望所は常時開放ですが、展望所側の駐車場は夜間閉鎖です。"
       }
     ],
     "responsibility": "施設設置：南阿蘇村",
     "responsibilitySource": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00001148.html",
     "imageOriginal": "https://www.vill.minamiaso.lg.jp/kiji0032929/3_2929_8600_up_8guwl0r0.png",
     "imageWidth": 280,
-    "imageHeight": 210
+    "imageHeight": 210,
+    "tagline": "三つの橋と谷を見渡す新阿蘇大橋の展望所",
+    "kind": "展望所・休憩施設",
+    "notice": "屋外デッキと休憩室、展望所側駐車場は利用時間が異なります。夜は駐車場入口の表示を確認します。",
+    "stay": "河陽周辺を拠点にすると、新阿蘇大橋と南阿蘇の水源を日中に組み合わせられます。",
+    "hours": "屋外展望所は常時開放。トイレ・休憩室は9:00〜17:00。展望所側駐車場は夜間閉鎖。",
+    "visitSource": "https://minamiaso.info/spot/yomyuru/"
   },
   {
     "slug": "green-road-viewpoint",
@@ -602,13 +725,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "外輪山のどちら側ですか？",
         "answer": "南外輪山の道路沿いにあります。"
+      },
+      {
+        "question": "冬の通行止めに当たった場合は？",
+        "answer": "規制区間に入らず、白川水源など谷側の立ち寄りに切り替えます。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：南阿蘇村の施設案内",
     "responsibilitySource": "https://www.vill.minamiaso.lg.jp/kiji0032929/index.html",
     "imageOriginal": "https://www.vill.minamiaso.lg.jp/kiji0032929/3_2929_6911_up_6xi10ngb.jpg",
     "imageWidth": 280,
-    "imageHeight": 187
+    "imageHeight": 187,
+    "tagline": "南外輪山のドライブで谷を眺める",
+    "kind": "道路沿いの展望所",
+    "notice": "冬の道路規制を調べ、停止できる場所に車を置いてから景色を見ましょう。",
+    "stay": "南阿蘇村内に泊まるなら、山道の通行状況に合わせて谷側観光へ切り替えられます。"
   },
   {
     "slug": "shirakawa-spring",
@@ -642,13 +773,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "駐車場はありますか？",
         "answer": "南阿蘇村の施設案内に駐車場ありと記載されています。"
+      },
+      {
+        "question": "協力金を払う対象は？",
+        "answer": "村の施設案内では高校生以上が対象で、中学生以下は無料です。"
       }
     ],
     "responsibility": "現地案内・問い合わせ：南阿蘇村の施設案内",
     "responsibilitySource": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=23",
     "imageOriginal": "https://www.vill.minamiaso.lg.jp/dynamic/common/UploadFileOutput.ashx?c_id=29&ext=jpg&file=29_23_pic1_DS18D1PK&folder=info&gzkbn=0&id=23&set_pic=1",
     "imageWidth": 280,
-    "imageHeight": 187
+    "imageHeight": 187,
+    "tagline": "白川の源と水神の社を訪ねる",
+    "kind": "湧水・神社境内",
+    "notice": "水の利用は境内の表示に従い、通路や取水場所を長時間占有しないようにします。",
+    "stay": "白水・中松周辺を拠点にすると、湧水巡りや南阿蘇鉄道と合わせやすくなります。"
   },
   {
     "slug": "takamori-spring-tunnel",
@@ -683,13 +822,21 @@ export const nearby: NearbyPlace[] = [
       {
         "question": "列車に乗るトンネルですか？",
         "answer": "鉄道工事は中止され、現在は公開区間を歩いて見学する公園です。"
+      },
+      {
+        "question": "閉園ぎりぎりに入れますか？",
+        "answer": "最終入園は閉園30分前です。往復して展示を見る時間も見込んで出かけましょう。"
       }
     ],
     "responsibility": "施設設置：高森町",
     "responsibilitySource": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000547.html",
     "imageOriginal": "https://asotakamori-kanko.com/wp-content/uploads/2022/04/1005_1-300x200.jpeg",
     "imageWidth": 300,
-    "imageHeight": 200
+    "imageHeight": 200,
+    "tagline": "鉄道の未成トンネルを流れる水をたどる",
+    "kind": "水源公園・トンネル",
+    "notice": "坑内は涼しく足元が湿ることがあります。羽織りと滑りにくい靴を用意し、最終入園前に到着します。",
+    "stay": "高森駅周辺に泊まると、公園と鉄道を同じ拠点で回れます。"
   }
 ];
 
